@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        table{
+            color: olive;
+            background-color: azure;
+        }
+        th{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Time Logger App</h2>
+    Task: <input type="text" id="task" placeholder="Task" style="color: orange;background-color: azure;border-radius: 9px;"><br><br>
+    Description : <input type="text" id="description" placeholder="Description" style="color: blueviolet;background-color: azure;border-radius: 9px;"><br><br>
+    Time: <input type="text" id="time" placeholder="00:00:00" style="color: blueviolet;background-color: azure;border-radius: 9px;"><br><br>
+    <button id="demo" style="background-color: yellowgreen;">submit</button><br><br>
+    
+    <button id="start">start</button><p>00:00:00</p>
+
+    <p id="time1">0</p>
+    
+    <table border="1" id="table">
+        <th>task</th>
+        <th>description</th>
+        <th>timing</th>
+        <tr>
+            <td>Program</td>
+            <td>do program</td>
+            <td>00:50:24</td>
+        </tr>
+        <tr>
+            <td>analyse data</td>
+            <td>attend the excel meet</td>
+            <td>00:43:23</td>
+        </tr>
+        <tr>
+            <td>meeting</td>
+            <td>attend meet</td>
+            <td>00:48:23</td>
+        </tr>
+        <tr>
+            <td>data cleaning</td>
+            <td>filter the cleaning</td>
+            <td>00:43:13</td>
+        </tr>
+        <tr>
+            <td>analyse the excel</td>
+            <td>done well today</td>
+            <td>00:52:94</td>
+        </tr>
+    </table>
+
+    <script src="task.js"></script>
+</body>
+</html>

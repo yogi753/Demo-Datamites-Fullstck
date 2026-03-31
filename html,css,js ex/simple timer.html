@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer Example</title>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+    let timerInterval;
+    let timerSeconds = 0;
+    function updateTimerDisplay() {
+        document.getElementById("timerValue").textContent = timerSeconds;
+    }
+    document.getElementById("startButton").addEventListener("click", function() {
+        timerInterval = setInterval(function() {
+            timerSeconds++;
+            updateTimerDisplay();
+        }, 1000);
+    });
+    document.getElementById("stopButton").addEventListener("click", function() {
+        clearInterval(timerInterval);
+    });
+});
+
+    </script>
+</head>
+<body>
+    <h1>Timer Example</h1>
+    <button id="startButton">Start Timer</button>
+    <button id="stopButton">Stop Timer</button>
+    <p id="timerDisplay">Timer: <span id="timerValue">0</span> seconds</p>
+</body>
+</html>
